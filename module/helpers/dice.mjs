@@ -76,7 +76,7 @@ export class DiceHelper {
     const currentStability = actor.system.stability.value;
 
     if (currentStability < cost) {
-      ui.notifications.warn("Estabilidade insuficiente para conjurar essa magia!");
+      ui.notifications.warn("Estabilidade insuficiente para conjurar essa manifestação!");
       return;
     }
 

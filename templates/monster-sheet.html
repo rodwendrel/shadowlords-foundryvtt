@@ -2,7 +2,7 @@
   <header class="sheet-header flexrow">
     <img class="profile-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" height="100" width="100" />
     <div class="header-fields flexcol">
-      <h1 class="charname"><input name="name" type="text" value="{{actor.name}}" placeholder="Nome do Monstro" /></h1>
+      <h1 class="charname"><input name="name" type="text" value="{{actor.name}}" placeholder="{{localize "SHADOWLORDS.MonsterNamePlaceholder"}}" /></h1>
       <div class="resources flexrow">
         <div class="resource flexcol">
           <label for="system.health.value">{{localize "SHADOWLORDS.Health"}}</label>
@@ -23,20 +23,20 @@
   </header>
 
   <nav class="sheet-tabs tabs" data-group="primary">
-    <a class="item" data-tab="stats">Estatísticas</a>
-    <a class="item" data-tab="inventory">Ataques & Itens</a>
+    <a class="item" data-tab="stats">{{localize "SHADOWLORDS.Statistics"}}</a>
+    <a class="item" data-tab="inventory">{{localize "SHADOWLORDS.AttacksAndItems"}}</a>
   </nav>
 
   <section class="sheet-body">
     <div class="tab stats" data-group="primary" data-tab="stats">
       <div class="form-group" style="margin-top: 10px;">
-        <h2>Ataques Especiais / Rotina</h2>
+        <h2>{{localize "SHADOWLORDS.SpecialAttacksRoutine"}}</h2>
         <div style="height: 150px;">
           <textarea name="system.attacks" data-dtype="String" style="width: 100%; height: 100%; padding: 5px; resize: none; background: rgba(0,0,0,0.5); color: #e0e0e0; border: 1px solid #444; font-family: inherit;">{{system.attacks}}</textarea>
         </div>
       </div>
       <div class="form-group" style="margin-top: 10px;">
-        <h2>Descrição</h2>
+        <h2>{{localize "SHADOWLORDS.Description"}}</h2>
         <div style="height: 150px;">
           <textarea name="system.description" data-dtype="String" style="width: 100%; height: 100%; padding: 5px; resize: none; background: rgba(0,0,0,0.5); color: #e0e0e0; border: 1px solid #444; font-family: inherit;">{{system.description}}</textarea>
         </div>
@@ -44,7 +44,7 @@
     </div>
 
     <div class="tab inventory" data-group="primary" data-tab="inventory">
-      <h2>Ataques/Armas <a class="item-create" data-type="weapon" style="cursor: pointer;"><i class="fas fa-plus"></i></a></h2>
+      <h2>{{localize "SHADOWLORDS.AttacksWeapons"}} <a class="item-create" data-type="weapon" style="cursor: pointer;"><i class="fas fa-plus"></i></a></h2>
       <ol class="item-list" style="list-style: none; padding: 0;">
         {{#each weapons as |item id|}}
         <li class="item flexrow" data-item-id="{{item._id}}"
@@ -64,7 +64,7 @@
         {{/each}}
       </ol>
       
-      <h2>Outros Itens <a class="item-create" data-type="gear" style="cursor: pointer;"><i class="fas fa-plus"></i></a></h2>
+      <h2>{{localize "SHADOWLORDS.OtherItems"}} <a class="item-create" data-type="gear" style="cursor: pointer;"><i class="fas fa-plus"></i></a></h2>
       <ol class="item-list" style="list-style: none; padding: 0;">
         {{#each gear as |item id|}}
         <li class="item flexrow" data-item-id="{{item._id}}"

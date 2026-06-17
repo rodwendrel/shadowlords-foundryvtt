@@ -21,7 +21,7 @@ Em Shadowlords, o fracasso muitas vezes significa a morte. Os jogadores têm a o
 
 ### 3. Fichas de Personagem Otimizadas
 As fichas foram construídas com uma identidade visual opressiva e minimalista, inspirada no estilo Old School (OSR):
-- Abas de Acesso Rápido para rolagem de magias e armas equipadas.
+- Abas de Acesso Rápido para rolagem de manifestações e armas equipadas.
 - Caixas de texto simples e diretas para anotações, dispensando formatações complexas e permitindo uma fluidez maior no registro do seu Diário de Campanha.
 - Rastreamento de Durabilidade para equipamentos, porque no Abismo, nada dura para sempre.
 

@@ -15,74 +15,25 @@
     {{/if}}
     {{#if (eq item.type "weapon")}}
     <div class="form-group">
-      <label>Dano (Ex: 1d6, 3d6)</label>
+      <label>{{localize "SHADOWLORDS.DamageExample"}}</label>
       <input type="text" name="system.damage" value="{{system.damage}}"/>
     </div>
     <div class="form-group">
-      <label>Tipo de Dano</label>
+      <label>{{localize "SHADOWLORDS.DamageType"}}</label>
       <select name="system.damageType">
-        {{#select system.damageType}}
-        <option value="Cortante">Cortante</option>
-        <option value="Perfurante">Perfurante</option>
-        <option value="Contundente">Contundente</option>
-        <option value="Oculto">Oculto</option>
-        <option value="Cortante e Perfurante">Cortante e Perfurante</option>
-        <option value="Contundente e Cortante">Contundente e Cortante</option>
-        <option value="Contundente e Perfurante">Contundente e Perfurante</option>
-        {{/select}}
+        {{selectOptions config.damageTypes selected=system.damageType}}
       </select>
     </div>
     <div class="form-group">
-      <label>Tipo de Arma</label>
+      <label>{{localize "SHADOWLORDS.WeaponType"}}</label>
       <select name="system.weaponType">
-        {{#select system.weaponType}}
-        <option value="melee">Corpo a Corpo</option>
-        <option value="ranged">Distância</option>
-        {{/select}}
+        {{selectOptions config.weaponTypes selected=system.weaponType}}
       </select>
     </div>
     <div class="form-group">
-      <label>Perícia Associada (Ex: combate, luta, arremesso)</label>
-      <select name="system.requiredSkill">
-        {{#select system.requiredSkill}}
-        <option value="">Nenhuma</option>
-        <option value="Arremesso">Arremesso</option>
-        <option value="Ataque Duplo">Ataque Duplo</option>
-        <option value="Caça">Caça</option>
-        <option value="Combate">Combate</option>
-        <option value="Conhecimento">Conhecimento</option>
-        <option value="Construção">Construção</option>
-        <option value="Cura">Cura</option>
-        <option value="Diplomacia">Diplomacia</option>
-        <option value="Erudição">Erudição</option>
-        <option value="Escalada">Escalada</option>
-        <option value="Exploração">Exploração</option>
-        <option value="Feitiçaria">Feitiçaria</option>
-        <option value="Furtividade">Furtividade</option>
-        <option value="Herbalismo">Herbalismo</option>
-        <option value="Idioma">Idioma</option>
-        <option value="Intimidação">Intimidação</option>
-        <option value="Lábia">Lábia</option>
-        <option value="Ladinagem">Ladinagem</option>
-        <option value="Lei">Lei</option>
-        <option value="Liderança">Liderança</option>
-        <option value="Luta">Luta</option>
-        <option value="Manha">Manha</option>
-        <option value="Montaria">Montaria</option>
-        <option value="Navegação">Navegação</option>
-        <option value="Negociação">Negociação</option>
-        <option value="Observação">Observação</option>
-        <option value="Ocultismo">Ocultismo</option>
-        <option value="Ofício">Ofício</option>
-        <option value="Persuasão">Persuasão</option>
-        <option value="Pontaria">Pontaria</option>
-        <option value="Prontidão">Prontidão</option>
-        <option value="Rastreio">Rastreio</option>
-        <option value="Religião">Religião</option>
-        <option value="Resistência">Resistência</option>
-        <option value="Sobrevivência">Sobrevivência</option>
-        <option value="Tradição">Tradição</option>
-        {{/select}}
+      <label>{{localize "SHADOWLORDS.AssociatedSkill"}}</label>
+      <select name="system.associatedSkill">
+        {{selectOptions config.combatSkills selected=system.associatedSkill}}
       </select>
     </div>
     {{/if}}
@@ -96,11 +47,11 @@
 
     {{#if (eq item.type "armor")}}
     <div class="form-group">
-      <label>Bônus de Defesa (+X)</label>
-      <input type="number" name="system.defenseBonus" value="{{system.defenseBonus}}"/>
+      <label>{{localize "SHADOWLORDS.ProtectionValue"}}</label>
+      <input type="number" name="system.protection" value="{{system.protection}}"/>
     </div>
     <div class="form-group">
-      <label>Proteção Especial (Texto)</label>
+      <label>{{localize "SHADOWLORDS.SpecialProtection"}}</label>
       <input type="text" name="system.specialProtection" value="{{system.specialProtection}}"/>
     </div>
     
@@ -137,8 +88,8 @@
       <input type="text" name="system.startingWeapon" value="{{system.startingWeapon}}"/>
     </div>
     <div class="form-group">
-      <label>Habilidades (Perícias)</label>
-      <input type="text" name="system.skills" value="{{system.skills}}"/>
+      <label>{{localize "SHADOWLORDS.EffectSpecialRules"}}</label>
+      <input type="text" name="system.effect" value="{{system.effect}}"/>
     </div>
     {{/if}}
 
@@ -150,7 +101,7 @@
     {{/if}}
 
     <div class="form-group" style="margin-top: 10px;">
-      <label>Descrição e Regras</label>
+      <label>{{localize "SHADOWLORDS.DescriptionAndRules"}}</label>
       <div class="description-container" style="height: 200px;">
         <textarea name="system.description" data-dtype="String" style="width: 100%; height: 100%; padding: 5px; resize: none; background: rgba(0,0,0,0.5); color: #e0e0e0; border: 1px solid #444; font-family: inherit;">{{system.description}}</textarea>
       </div>

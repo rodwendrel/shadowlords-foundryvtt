@@ -1,7 +1,7 @@
 {"_id":"1q7rds7soeq00000","name":"Caçador(a) de Bosques","type":"occupation","system":{"description":"Rolagem: 33-34","startingWeapon":"Arco Longo","skills":"Caça e Pontaria"}}
 {"_id":"32nb2p5dmou00000","name":"Bandido(a) de Cidadelas","type":"occupation","system":{"description":"Rolagem: 11-12","startingWeapon":"Faca","skills":"Ladinagem e Luta"}}
-{"_id":"87unomcmw8s00000","name":"Vidente de Profecias","type":"occupation","system":{"description":"Rolagem: 55-56","startingWeapon":"—","skills":"Feitiçaria e Tradição"}}
-{"_id":"c0aowhf5fs800000","name":"Sacerdote(isa) de Divindades","type":"occupation","system":{"description":"Rolagem: 35-36","startingWeapon":"—","skills":"Feitiçaria e Religião"}}
+{"_id":"87unomcmw8s00000","name":"Vidente de Profecias","type":"occupation","system":{"description":"Rolagem: 55-56","startingWeapon":"—","skills":"Ressonância e Tradição"}}
+{"_id":"c0aowhf5fs800000","name":"Sacerdote(isa) de Divindades","type":"occupation","system":{"description":"Rolagem: 35-36","startingWeapon":"—","skills":"Ressonância e Religião"}}
 {"_id":"chraqst5d7i00000","name":"Saqueador(a) de Tumbas","type":"occupation","system":{"description":"Rolagem: 31-32","startingWeapon":"Porrete","skills":"Exploração e Luta"}}
 {"_id":"ejd4wc62gqi00000","name":"Curandeiro(a) de Aldeias","type":"occupation","system":{"description":"Rolagem: 25-26","startingWeapon":"—","skills":"Cura e Herbalismo"}}
 {"_id":"jin1aep4eeo00000","name":"Soldado(a) de Batalhas","type":"occupation","system":{"description":"Rolagem: 61-62","startingWeapon":"Dardo e Lança","skills":"Arremesso e Combate"}}
@@ -9,10 +9,10 @@
 {"_id":"nd31f64fikl00000","name":"Guardião(ã) de Vilarejos","type":"occupation","system":{"description":"Rolagem: 23-24","startingWeapon":"Dardo","skills":"Arremesso e Intimidação"}}
 {"_id":"ngr5jffdhor00000","name":"Sentinela de Portões","type":"occupation","system":{"description":"Rolagem: 21-22","startingWeapon":"Lança","skills":"Combate e Observação"}}
 {"_id":"nzm1jel77pq00000","name":"Peregrino(a) de Templos","type":"occupation","system":{"description":"Rolagem: 53-54","startingWeapon":"—","skills":"Religião e Sobrevivência"}}
-{"_id":"pivwidbcrbc00000","name":"Adepto(a) de Cultos","type":"occupation","system":{"description":"Rolagem: 51-52","startingWeapon":"—","skills":"Ocultismo e Feitiçaria"}}
+{"_id":"pivwidbcrbc00000","name":"Adepto(a) de Cultos","type":"occupation","system":{"description":"Rolagem: 51-52","startingWeapon":"—","skills":"Ocultismo e Ressonância"}}
 {"_id":"rifiq1d6qne00000","name":"Andarilho(a) de Ermos","type":"occupation","system":{"description":"Rolagem: 45-46","startingWeapon":"Faca","skills":"Luta e Rastreio"}}
 {"_id":"smt79iudh0000000","name":"Lenhador(a) de Florestas","type":"occupation","system":{"description":"Rolagem: 43-44","startingWeapon":"Machado","skills":"Luta e Ofício"}}
-{"_id":"tznkyl32tek00000","name":"Conjurador(a) de Feitiços","type":"occupation","system":{"description":"Rolagem: 65-66","startingWeapon":"—","skills":"Erudição e Feitiçaria"}}
+{"_id":"tznkyl32tek00000","name":"Conjurador(a) de Manifestações","type":"occupation","system":{"description":"Rolagem: 65-66","startingWeapon":"—","skills":"Erudição e Ressonância"}}
 {"_id":"vlzt6n1x9hf00000","name":"Mercenário(a) de Escaramuças","type":"occupation","system":{"description":"Rolagem: 41-42","startingWeapon":"Espada Curta","skills":"Ataque Duplo e Combate"}}
 {"_id":"xbottlgjhof00000","name":"Salteador(a) de Estradas","type":"occupation","system":{"description":"Rolagem: 15-16","startingWeapon":"Besta","skills":"Furtividade e Pontaria"}}
 {"_id":"zbtg8kguce000000","name":"Arqueiro(a) de Muralhas","type":"occupation","system":{"description":"Rolagem: 13-14","startingWeapon":"Arco Curto","skills":"Pontaria e Prontidão"}}

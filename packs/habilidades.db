@@ -18,7 +18,7 @@
 {"_id":"eo41xegk59900000","name":"Conhecimento","type":"ability","system":{"description":"Compreende profundamente assuntos específicos.","effect":""}}
 {"_id":"jh2xtbj37f000000","name":"Ladinagem","type":"ability","system":{"description":"+1 para abrir fechaduras, desarmar armadilhas ou furtar.","effect":""}}
 {"_id":"jkbuq0r2vng00000","name":"Luta","type":"ability","system":{"description":"+1 no Ataque com armas do tipo Luta.","effect":""}}
-{"_id":"ka7j48nz00g00000","name":"Feitiçaria","type":"ability","system":{"description":"+1 em testes para conjurar feitiços.","effect":""}}
+{"_id":"ka7j48nz00g00000","name":"Ressonância","type":"ability","system":{"description":"+1 em testes para conjurar manifestações.","effect":""}}
 {"_id":"kgn92q355ej00000","name":"Tradição","type":"ability","system":{"description":"Conhece costumes, lendas e profecias de um povo.","effect":""}}
 {"_id":"kvb8xh2fpp000000","name":"Prontidão","type":"ability","system":{"description":"Age primeiro no ataque e raramente é surpreendido.","effect":""}}
 {"_id":"l8l92mwd40000000","name":"Observação","type":"ability","system":{"description":"Capacidade de notar detalhes ocultos.","effect":""}}
