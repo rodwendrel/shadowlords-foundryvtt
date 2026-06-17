@@ -1,0 +1,36 @@
+{"_id":"0iaynexbnv080000","name":"Lei","type":"ability","system":{"description":"Conhecimento de códigos penais.","effect":""}}
+{"_id":"0utnnr5zmiw00000","name":"Ataque Duplo","type":"ability","system":{"description":"Permite realizar a rolagem de Ataque duas vezes na sua vez.","effect":""}}
+{"_id":"0ywsq22jtops0000","name":"Escalada","type":"ability","system":{"description":"Permite subir superfícies íngremes.","effect":""}}
+{"_id":"0zwazt0n9zje0000","name":"Resistência","type":"ability","system":{"description":"+1 em testes de esforço incomum ou para resistir a venenos.","effect":""}}
+{"_id":"16clg21b7hj00000","name":"Caça","type":"ability","system":{"description":"Permite construir armadilhas simples e preparar alimentos.","effect":""}}
+{"_id":"6hug8c0f1wa00000","name":"Religião","type":"ability","system":{"description":"Conhece ritos e crenças divinas.","effect":""}}
+{"_id":"7op4eliva0f00000","name":"Erudição","type":"ability","system":{"description":"Capacidade de ler e escrever textos simples.","effect":""}}
+{"_id":"7witqtpgtno00000","name":"Idioma","type":"ability","system":{"description":"Conhece outras línguas e se comunica nelas.","effect":""}}
+{"_id":"a0jaf69jddm00000","name":"Diplomacia","type":"ability","system":{"description":"Conduz situações delicadas com bom senso.","effect":""}}
+{"_id":"ak4zdb8wot000000","name":"Furtividade","type":"ability","system":{"description":"+1 em testes para se esconder ou mover silenciosamente.","effect":""}}
+{"_id":"atj9ww2c0ab00000","name":"Herbalismo","type":"ability","system":{"description":"Sabe buscar ervas e preparar remédios ou antídotos.","effect":""}}
+{"_id":"bedrieotb5j00000","name":"Navegação","type":"ability","system":{"description":"Sabe conduzir embarcações na água.","effect":""}}
+{"_id":"c5zlwg9gr8m00000","name":"Exploração","type":"ability","system":{"description":"+1 em testes para encontrar coisas nos ermos.","effect":""}}
+{"_id":"cl3kykamxwr00000","name":"Persuasão","type":"ability","system":{"description":"+1 em testes para convencer outras pessoas.","effect":""}}
+{"_id":"dblfry0gwcf00000","name":"Pontaria","type":"ability","system":{"description":"+1 no Ataque com armas do tipo Pontaria.","effect":""}}
+{"_id":"e6aew0xgyze00000","name":"Liderança","type":"ability","system":{"description":"+1 em testes para comandar outras pessoas.","effect":""}}
+{"_id":"e7erygdhc9g00000","name":"Intimidação","type":"ability","system":{"description":"+1 em testes para amedrontar ou subjugar.","effect":""}}
+{"_id":"eo41xegk59900000","name":"Conhecimento","type":"ability","system":{"description":"Compreende profundamente assuntos específicos.","effect":""}}
+{"_id":"jh2xtbj37f000000","name":"Ladinagem","type":"ability","system":{"description":"+1 para abrir fechaduras, desarmar armadilhas ou furtar.","effect":""}}
+{"_id":"jkbuq0r2vng00000","name":"Luta","type":"ability","system":{"description":"+1 no Ataque com armas do tipo Luta.","effect":""}}
+{"_id":"ka7j48nz00g00000","name":"Feitiçaria","type":"ability","system":{"description":"+1 em testes para conjurar feitiços.","effect":""}}
+{"_id":"kgn92q355ej00000","name":"Tradição","type":"ability","system":{"description":"Conhece costumes, lendas e profecias de um povo.","effect":""}}
+{"_id":"kvb8xh2fpp000000","name":"Prontidão","type":"ability","system":{"description":"Age primeiro no ataque e raramente é surpreendido.","effect":""}}
+{"_id":"l8l92mwd40000000","name":"Observação","type":"ability","system":{"description":"Capacidade de notar detalhes ocultos.","effect":""}}
+{"_id":"mh2sig681ld00000","name":"Construção","type":"ability","system":{"description":"Planeja e executa habitações, fortificações ou escavações.","effect":""}}
+{"_id":"mq2a8xacrwb00000","name":"Manha","type":"ability","system":{"description":"Resolve problemas usando subterfúgios ou contatos.","effect":""}}
+{"_id":"obhfo6xz9tr00000","name":"Ocultismo","type":"ability","system":{"description":"Compreende assuntos místicos e obscuros.","effect":""}}
+{"_id":"pj2j4pdfyw000000","name":"Rastreio","type":"ability","system":{"description":"+1 em testes para encontrar pegadas ou rastros.","effect":""}}
+{"_id":"pru5k186e0d00000","name":"Ofício","type":"ability","system":{"description":"Capaz de executar um trabalho manual especializado.","effect":""}}
+{"_id":"q7iwx2je8jb00000","name":"Combate","type":"ability","system":{"description":"+1 no Ataque com armas do tipo Combate.","effect":""}}
+{"_id":"qfiuuer4wcn00000","name":"Arremesso","type":"ability","system":{"description":"+1 no Ataque com armas de arremesso.","effect":""}}
+{"_id":"s7dysqbthf000000","name":"Montaria","type":"ability","system":{"description":"Sabe conduzir e guiar animais de montaria.","effect":""}}
+{"_id":"sqvkyfe0cf000000","name":"Cura","type":"ability","system":{"description":"+1 no teste de curar ferimentos. Sucesso recupera $1d3+3$ PV da vítima.","effect":""}}
+{"_id":"wvfvf45lvp000000","name":"Sobrevivência","type":"ability","system":{"description":"+1 em testes para encontrar abrigo nos ermos.","effect":""}}
+{"_id":"xy88au0rau000000","name":"Lábia","type":"ability","system":{"description":"+1 em testes para enganar pessoas.","effect":""}}
+{"_id":"z4ps5a7si2900000","name":"Negociação","type":"ability","system":{"description":"+1 em testes para barganhar.","effect":""}}

@@ -1,0 +1,81 @@
+/* Character Sheet Specifics */
+.shadowlords {
+  .sheet-header {
+    flex: 0 0 auto;
+  }
+
+  .charname-container {
+    flex: 0 0 auto;
+    background: $color-bg-panel;
+    padding: 5px;
+    margin-bottom: 15px;
+    border: 1px solid $color-border-subtle;
+    border-radius: $border-radius-small;
+
+    .charname {
+      margin: 0;
+      border: none;
+      
+      input {
+        background: transparent;
+        color: $color-border-main;
+        border: none;
+        text-align: center;
+        font-size: 28px;
+        width: 100%;
+        
+        &:focus {
+          border-bottom: none;
+        }
+      }
+    }
+  }
+
+  .profile-img {
+    border: 2px solid $color-border-main;
+    background: #000;
+    border-radius: $border-radius-small;
+    object-fit: cover;
+  }
+
+  /* Resource blocks (Health, Stability, Defense) */
+  .resource {
+    background: $color-bg-panel;
+    border: 1px solid $color-border-subtle;
+    border-radius: 6px;
+    padding: 5px;
+    text-align: center;
+    
+    label {
+      text-transform: uppercase;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+    
+    .resource-content input {
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+      background: transparent;
+      border: none;
+    }
+  }
+
+  /* Rollable elements */
+  .rollable {
+    cursor: pointer;
+    transition: all 0.2s;
+    
+    &:hover {
+      color: $color-border-main;
+      text-shadow: 0 0 5px $color-accent-hover;
+    }
+  }
+
+  /* Special styling for inline borders inside sheets */
+  .char-background .form-group input {
+    border: 1px dashed $color-border-subtle !important;
+    background: $color-input-bg !important;
+    color: #ccc;
+  }
+}

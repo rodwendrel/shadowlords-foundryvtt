@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Asul:wght@400;700&display=swap');
+
+/* Base styles for the Shadowlords system */
+.window-app.shadowlords .window-content {
+  @include noise-texture;
+  color: $color-text-light;
+  font-family: $font-primary;
+  border: $border-thickness solid $color-border-main;
+  border-radius: $border-radius-main;
+}
+
+.shadowlords.sheet.actor {
+  min-width: 600px;
+  min-height: 500px;
+}
+
+.shadowlords.sheet.item {
+  min-width: 500px;
+  min-height: 400px;
+}
+
+/* Typography */
+.shadowlords {
+  font-family: $font-primary;
+
+  h1, h2, h3, h4, label {
+    color: $color-border-main;
+    font-family: $font-primary;
+  }
+}
+
+/* Fix Foundry VTT Default App Backgrounds */
+.shadowlords .sheet-body {
+  background: transparent;
+}
+
+/* Common Inputs and Selects */
+.shadowlords {
+  input[type="text"],
+  input[type="number"],
+  select {
+    background: $color-input-bg;
+    color: $color-border-main;
+    border: none;
+    border-bottom: 1px solid $color-border-subtle;
+    border-radius: 0;
+    font-family: $font-primary;
+
+    &:focus {
+      border-bottom: 2px solid $color-border-main;
+      outline: none;
+      box-shadow: none;
+    }
+  }
+
+  input[readonly] {
+    border-bottom: 1px dashed $color-border-subtle !important;
+    color: $color-text-muted;
+  }
+
+  select option {
+    background: #222;
+    color: $color-border-main;
+  }
+
+  input[type="checkbox"] {
+    accent-color: #555;
+    cursor: pointer;
+  }
+}
+
+/* Editor */
+.shadowlords .editor {
+  background: $color-bg-panel !important;
+  border: 1px solid $color-border-subtle !important;
+  color: $color-text-light !important;
+
+  .editor-content {
+    color: $color-text-light;
+    p {
+      color: $color-text-light;
+    }
+  }
+}
+
+/* Lógica de Criptografia por Sintonia */
+.cryptic-text-container .editor-content,
+.cryptic-text-container .journal-page-content,
+.cryptic-text-container .journal-entry-content {
+  font-family: "Wingdings", "Webdings", "Symbol", monospace !important;
+  font-size: 1.2em !important;
+  letter-spacing: 2px !important;
+  color: #ff5555 !important;
+  text-shadow: 0 0 5px rgba(255, 0, 0, 0.8) !important;
+  user-select: none !important; /* Previne copiar o texto para o bloco de notas e ler */
+}
+
+.sintonia-banner {
+  background: rgba(100, 0, 0, 0.5);
+  border: 1px solid #ff5555;
+  color: #ffaaaa;
+  padding: 5px 10px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-align: center;
+  font-family: $font-primary;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}

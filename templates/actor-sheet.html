@@ -1,0 +1,228 @@
+<form class="{{cssClass}} flexcol" autocomplete="off">
+  <div class="charname-container">
+    <h1 class="charname"><input name="name" type="text" value="{{actor.name}}" placeholder="Nome do Personagem" /></h1>
+  </div>
+
+  <header class="sheet-header flexrow" style="align-items: flex-start; gap: 15px; margin-bottom: 15px;">
+    <img class="profile-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" style="height: 120px; width: 120px;" />
+    <div class="header-fields flexcol" style="flex: 1; gap: 10px;">
+      <div class="char-background flexrow" style="gap: 10px;">
+        <div class="form-group flexcol" style="flex: 1; text-align: center;">
+          <label style="font-weight: bold; font-size: 14px;">Ocupação</label>
+          <input type="text" name="system.occupation" value="{{system.occupation}}" placeholder="Arraste do Compêndio..." readonly />
+        </div>
+        <div class="form-group flexcol" style="flex: 1; text-align: center;">
+          <label style="font-weight: bold; font-size: 14px;">Origem</label>
+          <input type="text" name="system.origin" value="{{system.origin}}" placeholder="Arraste do Compêndio..." readonly />
+        </div>
+      </div>
+      <div class="resources flexrow">
+        <div class="resource flexcol">
+          <label for="system.health.value">{{localize "SHADOWLORDS.Health"}}</label>
+          <div class="resource-content flexrow">
+            <input type="text" name="system.health.value" value="{{system.health.value}}" data-dtype="Number" />
+            <span> / </span>
+            <input type="text" name="system.health.max" value="{{system.health.max}}" data-dtype="Number" />
+          </div>
+        </div>
+        <div class="resource flexcol">
+          <label for="system.stability.value">{{localize "SHADOWLORDS.Stability"}}</label>
+          <div class="resource-content flexrow">
+            <input type="text" name="system.stability.value" value="{{system.stability.value}}" data-dtype="Number" />
+            <span> / </span>
+            <input type="text" name="system.stability.max" value="{{system.stability.max}}" data-dtype="Number" />
+          </div>
+        </div>
+      </div>
+      <div class="resources flexrow">
+        <div class="resource flexcol">
+          <label for="system.defense.value">{{localize "SHADOWLORDS.Defense"}}</label>
+          <div class="resource-content flexrow">
+            <input type="text" name="system.defense.value" value="{{system.defense.value}}" data-dtype="Number"
+              disabled />
+          </div>
+        </div>
+        <div class="resource flexcol">
+          <label for="system.attunement.value">{{localize "SHADOWLORDS.Attunement"}}</label>
+          <div class="resource-content flexrow">
+            <input type="text" name="system.attunement.value" value="{{system.attunement.value}}" data-dtype="Number"
+              disabled />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sheet-tabs tabs" data-group="primary">
+    <a class="item" data-tab="attributes">{{localize "SHADOWLORDS.Attributes"}}</a>
+    <a class="item" data-tab="inventory">Inventário</a>
+    <a class="item" data-tab="magic">Magias/Habilidades</a>
+    <a class="item" data-tab="notes">Anotações</a>
+  </nav>
+
+  <section class="sheet-body">
+    <div class="tab attributes" data-group="primary" data-tab="attributes">
+      <div style="display: flex; gap: 20px;">
+        <!-- Left Column: Attributes -->
+        <div class="attributes-grid" style="flex: 1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; padding: 10px;">
+          {{#each system.attributes as |attr key|}}
+          <div class="attribute flexcol" style="text-align: center; background: rgba(255,255,255,0.02); padding: 10px; border-radius: 8px; border: 1px solid #333;">
+            <label for="system.attributes.{{key}}.value" class="rollable" data-roll-type="attribute"
+              data-attribute="{{key}}" style="cursor: pointer; font-weight: bold; font-size: 18px;">
+              {{attr.label}}
+            </label>
+            <input type="text" name="system.attributes.{{key}}.value" value="{{attr.value}}" data-dtype="Number"
+              style="width: 50px; text-align: center; margin: 5px auto; font-size: 20px; font-weight: bold;" />
+            <span class="attribute-mod" style="font-size: 16px; color: #888;">Mod: {{attr.modString}}</span>
+          </div>
+          {{/each}}
+        </div>
+
+        <!-- Right Column: Quick Access -->
+        <div class="quick-access" style="flex: 1; padding: 10px; border-left: 1px solid #333;">
+          <h2 style="border-bottom: 1px solid #444; margin-bottom: 10px;">Acesso Rápido</h2>
+          
+          <h3 style="color: #aaa; margin-top: 10px;">Armas Equipadas</h3>
+          {{#if equippedWeapons.length}}
+          <ul class="item-list" style="margin-bottom: 15px;">
+            {{#each equippedWeapons as |item|}}
+            <li class="item flexrow" data-item-id="{{item._id}}" style="border-bottom: 1px solid #333; padding: 5px;">
+              <div class="item-name" style="flex: 1;">
+                <h4 style="margin:0;">{{item.name}}</h4>
+              </div>
+              <div class="item-controls">
+                <a class="item-control item-roll" title="Rolar Ataque" style="margin-right: 5px;"><i class="fas fa-crosshairs"></i></a>
+                <a class="item-control item-damage" title="Rolar Dano" style="color: darkred;"><i class="fas fa-tint"></i></a>
+              </div>
+            </li>
+            {{/each}}
+          </ul>
+          {{else}}
+          <p style="color: #666; font-style: italic;">Nenhuma arma equipada.</p>
+          {{/if}}
+
+          <h3 style="color: #aaa; margin-top: 10px;">Feitiços / Conjurações</h3>
+          {{#if spells.length}}
+          <ul class="item-list">
+            {{#each spells as |item|}}
+            <li class="item flexrow" data-item-id="{{item._id}}" style="border-bottom: 1px solid #333; padding: 5px;">
+              <div class="item-name" style="flex: 1;">
+                <h4 style="margin:0;">{{item.name}}</h4>
+              </div>
+              <div class="item-controls">
+                <a class="item-control item-roll" title="Conjurar Magia"><i class="fas fa-dice-d20"></i></a>
+              </div>
+            </li>
+            {{/each}}
+          </ul>
+          {{else}}
+          <p style="color: #666; font-style: italic;">Nenhuma magia conhecida.</p>
+          {{/if}}
+        </div>
+      </div>
+    </div>
+
+    <div class="tab inventory" data-group="primary" data-tab="inventory">
+      <h2>Armas <a class="item-create" data-type="weapon" style="cursor: pointer;"><i class="fas fa-plus"></i></a></h2>
+      <ol class="item-list" style="list-style: none; padding: 0;">
+        {{#each weapons as |item id|}}
+        <li class="item flexrow" data-item-id="{{item._id}}"
+          style="display: flex; justify-content: space-between; border-bottom: 1px solid #ccc; padding: 5px;">
+          <div class="item-name">
+            <h4>{{item.name}}</h4>
+          </div>
+          <div class="item-controls">
+            <a class="item-control item-toggle {{#if item.system.equipped}}equipped{{else}}unequipped{{/if}}" title="Equip/Unequip" style="cursor: pointer; margin-right: 5px;"><i class="fas fa-shield-alt"></i></a>
+            <a class="item-control item-roll" title="Roll Attack" style="cursor: pointer; margin-right: 5px;"><i class="fas fa-crosshairs"></i></a>
+            <a class="item-control item-damage" title="Roll Damage" style="cursor: pointer; margin-right: 5px; color: darkred;"><i class="fas fa-tint"></i></a>
+            <a class="item-control item-edit" title="Edit Item" style="cursor: pointer;"><i class="fas fa-edit"></i></a>
+            <a class="item-control item-delete" title="Delete Item" style="cursor: pointer; color: red;"><i
+                class="fas fa-trash"></i></a>
+          </div>
+        </li>
+        {{/each}}
+      </ol>
+      <h2>Armaduras <a class="item-create" data-type="armor" style="cursor: pointer;"><i class="fas fa-plus"></i></a>
+      </h2>
+      <ol class="item-list" style="list-style: none; padding: 0;">
+        {{#each armors as |item id|}}
+        <li class="item flexrow" data-item-id="{{item._id}}"
+          style="display: flex; justify-content: space-between; border-bottom: 1px solid #ccc; padding: 5px;">
+          <div class="item-name">
+            <h4>{{item.name}} {{#if item.system.durability.max}}<span style="font-size: 12px; color: #666;">({{item.system.durability.value}}/{{item.system.durability.max}})</span>{{/if}}</h4>
+          </div>
+          <div class="item-controls">
+            <a class="item-control item-toggle {{#if item.system.equipped}}equipped{{else}}unequipped{{/if}}" title="Equip/Unequip" style="cursor: pointer; margin-right: 5px;"><i class="fas fa-shield-alt"></i></a>
+            <a class="item-control item-edit" title="Edit Item" style="cursor: pointer;"><i class="fas fa-edit"></i></a>
+            <a class="item-control item-delete" title="Delete Item" style="cursor: pointer; color: red;"><i
+                class="fas fa-trash"></i></a>
+          </div>
+        </li>
+        {{/each}}
+      </ol>
+      <h2>Equipamentos <a class="item-create" data-type="gear" style="cursor: pointer;"><i class="fas fa-plus"></i></a>
+      </h2>
+      <ol class="item-list" style="list-style: none; padding: 0;">
+        {{#each gear as |item id|}}
+        <li class="item flexrow" data-item-id="{{item._id}}"
+          style="display: flex; justify-content: space-between; border-bottom: 1px solid #ccc; padding: 5px;">
+          <div class="item-name">
+            <h4>{{item.name}}</h4>
+          </div>
+          <div class="item-controls">
+            <a class="item-control item-edit" title="Edit Item" style="cursor: pointer;"><i class="fas fa-edit"></i></a>
+            <a class="item-control item-delete" title="Delete Item" style="cursor: pointer; color: red;"><i
+                class="fas fa-trash"></i></a>
+          </div>
+        </li>
+        {{/each}}
+      </ol>
+    </div>
+
+    <div class="tab magic" data-group="primary" data-tab="magic">
+      <h2>Feitiços / Conjurações <a class="item-create" data-type="spell" style="cursor: pointer;"><i
+            class="fas fa-plus"></i></a></h2>
+      <ol class="item-list" style="list-style: none; padding: 0;">
+        {{#each spells as |item id|}}
+        <li class="item flexrow" data-item-id="{{item._id}}"
+          style="display: flex; justify-content: space-between; border-bottom: 1px solid #ccc; padding: 5px;">
+          <div class="item-name">
+            <h4>{{item.name}}</h4>
+          </div>
+          <div class="item-controls">
+            <a class="item-control item-roll" title="Roll Spell" style="cursor: pointer; margin-right: 5px;"><i
+                class="fas fa-dice-d20"></i></a>
+            <a class="item-control item-edit" title="Edit Item" style="cursor: pointer;"><i class="fas fa-edit"></i></a>
+            <a class="item-control item-delete" title="Delete Item" style="cursor: pointer; color: red;"><i
+                class="fas fa-trash"></i></a>
+          </div>
+        </li>
+        {{/each}}
+      </ol>
+      <h2>Habilidades <a class="item-create" data-type="ability" style="cursor: pointer;"><i
+            class="fas fa-plus"></i></a></h2>
+      <ol class="item-list" style="list-style: none; padding: 0;">
+        {{#each abilities as |item id|}}
+        <li class="item flexrow" data-item-id="{{item._id}}"
+          style="display: flex; justify-content: space-between; border-bottom: 1px solid #ccc; padding: 5px;">
+          <div class="item-name">
+            <h4>{{item.name}}</h4>
+          </div>
+          <div class="item-controls">
+            <a class="item-control item-edit" title="Edit Item" style="cursor: pointer;"><i class="fas fa-edit"></i></a>
+            <a class="item-control item-delete" title="Delete Item" style="cursor: pointer; color: red;"><i
+                class="fas fa-trash"></i></a>
+          </div>
+        </li>
+        {{/each}}
+      </ol>
+    </div>
+    
+    <div class="tab notes" data-group="primary" data-tab="notes">
+      <div style="height: 100%; display: flex; flex-direction: column; padding: 10px;">
+        <h2 style="border-bottom: 1px solid #444; margin-bottom: 10px;">Diário e Anotações</h2>
+        <textarea name="system.notes" data-dtype="String" style="flex: 1; min-height: 300px; padding: 10px; resize: vertical; background: rgba(0,0,0,0.5); color: #e0e0e0; border: 1px solid #444; font-family: inherit;">{{system.notes}}</textarea>
+      </div>
+    </div>
+  </section>
+</form>

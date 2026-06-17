@@ -1,0 +1,83 @@
+{
+  "id": "shadowlords",
+  "title": "Shadowlords 3e",
+  "description": "Sistema customizado baseado no Shadowlords Mini System 3e.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "Rodrigo Ferreira",
+      "flags": {}
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/rodwendrel/shadowlords-foundryvtt/main/system.json",
+  "download": "https://github.com/rodwendrel/shadowlords-foundryvtt/releases/latest/download/system.zip",
+  "esmodules": [
+    "shadowlords.js"
+  ],
+  "styles": [
+    "css/shadowlords.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json",
+      "flags": {}
+    }
+  ],
+  "packs": [
+    {
+      "name": "habilidades",
+      "label": "Habilidades",
+      "path": "packs/habilidades.db",
+      "type": "Item",
+      "system": "shadowlords"
+    },
+    {
+      "name": "armas",
+      "label": "Armas",
+      "path": "packs/armas.db",
+      "type": "Item",
+      "system": "shadowlords"
+    },
+    {
+      "name": "armaduras",
+      "label": "Armaduras",
+      "path": "packs/armaduras.db",
+      "type": "Item",
+      "system": "shadowlords"
+    },
+    {
+      "name": "equipamentos",
+      "label": "Equipamentos Gerais",
+      "path": "packs/equipamentos.db",
+      "type": "Item",
+      "system": "shadowlords"
+    },
+    {
+      "name": "origens",
+      "label": "Origens",
+      "path": "packs/origens.db",
+      "type": "Item",
+      "system": "shadowlords"
+    },
+    {
+      "name": "ocupacoes",
+      "label": "Ocupações",
+      "path": "packs/ocupacoes.db",
+      "type": "Item",
+      "system": "shadowlords"
+    }
+  ],
+  "primaryTokenAttribute": "health",
+  "secondaryTokenAttribute": "stability"
+}

@@ -1,0 +1,19 @@
+{
+  "Actor": {
+    "types": ["character", "monster"],
+    "templates": {},
+    "character": {},
+    "monster": {}
+  },
+  "Item": {
+    "types": ["weapon", "armor", "ability", "spell", "gear", "origin", "occupation"],
+    "templates": {},
+    "weapon": {},
+    "armor": {},
+    "ability": {},
+    "spell": {},
+    "gear": {},
+    "origin": {},
+    "occupation": {}
+  }
+}

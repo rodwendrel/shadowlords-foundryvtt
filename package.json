@@ -1,0 +1,18 @@
+{
+  "name": "shadowlords3e",
+  "version": "1.0.0",
+  "description": "",
+  "main": "shadowlords.js",
+  "scripts": {
+    "build:css": "sass scss/shadowlords.scss css/shadowlords.css",
+    "watch:css": "sass --watch scss/shadowlords.scss:css/shadowlords.css",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "sass": "^1.101.0"
+  }
+}

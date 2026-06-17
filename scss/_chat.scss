@@ -1,0 +1,77 @@
+/* Estilização do Chat (Foundry VTT base e Shadowlords) */
+
+.chat-message, .message {
+  background: $color-bg-dark !important;
+  color: $color-text-light !important;
+  border: 2px solid $color-border-subtle !important;
+  border-radius: $border-radius-main;
+  font-family: $font-primary;
+  margin-bottom: 8px;
+
+  * {
+    color: inherit;
+  }
+
+  /* Estilos padrão do cabeçalho da mensagem */
+  .message-header {
+    color: $color-border-main;
+    border-bottom: 1px dashed $color-border-subtle;
+    padding-bottom: 3px;
+    margin-bottom: 5px;
+    
+    .message-sender {
+      font-weight: bold;
+    }
+  }
+
+  /* Tooltips e Rolagens padrão do Foundry */
+  .dice-roll {
+    .dice-formula, .dice-total {
+      background: $color-bg-panel;
+      border: 1px solid $color-border-subtle;
+      color: $color-border-main;
+      box-shadow: none;
+      border-radius: $border-radius-small;
+    }
+    
+    .dice-tooltip {
+      background: #111;
+      border: 1px solid $color-border-subtle;
+      border-radius: $border-radius-small;
+      
+      .dice-rolls .roll {
+        color: #000; /* As faces dos dados costumam ter fundo branco/preto */
+        &.max { color: green; }
+        &.min { color: red; }
+      }
+    }
+  }
+
+  /* Nossa div customizada */
+  .shadowlords.roll {
+    padding: 5px;
+
+    button {
+      background: $color-bg-panel;
+      border: 1px solid $color-border-subtle;
+      color: $color-text-light;
+      font-family: $font-primary;
+      transition: all 0.2s;
+      
+      &:hover {
+        background: rgba(255, 255, 255, 0.1);
+        color: $color-border-main;
+        box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+      }
+      
+      &.burn-pv, &.burn-stability {
+        border-color: $color-accent-danger;
+        &:hover {
+          background: rgba(217, 56, 56, 0.2);
+          color: #ffaaaa;
+          box-shadow: 0 0 5px $color-accent-danger;
+        }
+      }
+    }
+  }
+}

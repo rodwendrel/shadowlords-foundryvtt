@@ -1,0 +1,159 @@
+<form class="{{cssClass}} flexcol" autocomplete="off">
+  <header class="sheet-header flexrow">
+    <img class="profile-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" style="height: 64px; width: 64px;"/>
+    <div class="header-fields flexcol" style="margin-left: 10px;">
+      <h1 class="charname"><input name="name" type="text" value="{{item.name}}" placeholder="Name"/></h1>
+    </div>
+  </header>
+
+  <div class="sheet-body" style="padding-top: 10px;">
+    {{#if (ne item.type "spell")}}
+    <div class="form-group">
+      <label>Custo (Dinheiro)</label>
+      <input type="number" name="system.cost" value="{{system.cost}}" style="width: 80px; text-align: center;"/>
+    </div>
+    {{/if}}
+    {{#if (eq item.type "weapon")}}
+    <div class="form-group">
+      <label>Dano (Ex: 1d6, 3d6)</label>
+      <input type="text" name="system.damage" value="{{system.damage}}"/>
+    </div>
+    <div class="form-group">
+      <label>Tipo de Dano</label>
+      <select name="system.damageType">
+        {{#select system.damageType}}
+        <option value="Cortante">Cortante</option>
+        <option value="Perfurante">Perfurante</option>
+        <option value="Contundente">Contundente</option>
+        <option value="Oculto">Oculto</option>
+        <option value="Cortante e Perfurante">Cortante e Perfurante</option>
+        <option value="Contundente e Cortante">Contundente e Cortante</option>
+        <option value="Contundente e Perfurante">Contundente e Perfurante</option>
+        {{/select}}
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Tipo de Arma</label>
+      <select name="system.weaponType">
+        {{#select system.weaponType}}
+        <option value="melee">Corpo a Corpo</option>
+        <option value="ranged">Distância</option>
+        {{/select}}
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Perícia Associada (Ex: combate, luta, arremesso)</label>
+      <select name="system.requiredSkill">
+        {{#select system.requiredSkill}}
+        <option value="">Nenhuma</option>
+        <option value="Arremesso">Arremesso</option>
+        <option value="Ataque Duplo">Ataque Duplo</option>
+        <option value="Caça">Caça</option>
+        <option value="Combate">Combate</option>
+        <option value="Conhecimento">Conhecimento</option>
+        <option value="Construção">Construção</option>
+        <option value="Cura">Cura</option>
+        <option value="Diplomacia">Diplomacia</option>
+        <option value="Erudição">Erudição</option>
+        <option value="Escalada">Escalada</option>
+        <option value="Exploração">Exploração</option>
+        <option value="Feitiçaria">Feitiçaria</option>
+        <option value="Furtividade">Furtividade</option>
+        <option value="Herbalismo">Herbalismo</option>
+        <option value="Idioma">Idioma</option>
+        <option value="Intimidação">Intimidação</option>
+        <option value="Lábia">Lábia</option>
+        <option value="Ladinagem">Ladinagem</option>
+        <option value="Lei">Lei</option>
+        <option value="Liderança">Liderança</option>
+        <option value="Luta">Luta</option>
+        <option value="Manha">Manha</option>
+        <option value="Montaria">Montaria</option>
+        <option value="Navegação">Navegação</option>
+        <option value="Negociação">Negociação</option>
+        <option value="Observação">Observação</option>
+        <option value="Ocultismo">Ocultismo</option>
+        <option value="Ofício">Ofício</option>
+        <option value="Persuasão">Persuasão</option>
+        <option value="Pontaria">Pontaria</option>
+        <option value="Prontidão">Prontidão</option>
+        <option value="Rastreio">Rastreio</option>
+        <option value="Religião">Religião</option>
+        <option value="Resistência">Resistência</option>
+        <option value="Sobrevivência">Sobrevivência</option>
+        <option value="Tradição">Tradição</option>
+        {{/select}}
+      </select>
+    </div>
+    {{/if}}
+
+    {{#if (eq item.type "spell")}}
+    <div class="form-group">
+      <label>Custo (Pontos de Estabilidade)</label>
+      <input type="number" name="system.cost" value="{{system.cost}}"/>
+    </div>
+    {{/if}}
+
+    {{#if (eq item.type "armor")}}
+    <div class="form-group">
+      <label>Bônus de Defesa (+X)</label>
+      <input type="number" name="system.defenseBonus" value="{{system.defenseBonus}}"/>
+    </div>
+    <div class="form-group">
+      <label>Proteção Especial (Texto)</label>
+      <input type="text" name="system.specialProtection" value="{{system.specialProtection}}"/>
+    </div>
+    
+    <h3 style="margin-top: 15px; border-bottom: 1px solid #ccc;">Redução de Dano e Durabilidade</h3>
+    <div class="form-group">
+      <label>Fórmula de Redução (Ex: 1d3+3)</label>
+      <input type="text" name="system.reductionFormula" value="{{system.reductionFormula}}"/>
+    </div>
+    
+    <div class="form-group">
+      <label>Tipos Protegidos</label>
+      <div style="display: flex; gap: 10px; align-items: center; justify-content: space-between; width: 100%;">
+        <label><input type="checkbox" name="system.protectionTypes.slashing" {{checked system.protectionTypes.slashing}}/> Cortante</label>
+        <label><input type="checkbox" name="system.protectionTypes.piercing" {{checked system.protectionTypes.piercing}}/> Perfurante</label>
+        <label><input type="checkbox" name="system.protectionTypes.bludgeoning" {{checked system.protectionTypes.bludgeoning}}/> Contundente</label>
+        <label><input type="checkbox" name="system.protectionTypes.occult" {{checked system.protectionTypes.occult}}/> Oculto</label>
+      </div>
+    </div>
+
+    <div class="form-group" style="margin-top: 10px; align-items: center;">
+      <label>Durabilidade (Atual / Máx)</label>
+      <div style="display: flex; gap: 5px; align-items: center;">
+        <input type="number" name="system.durability.value" value="{{system.durability.value}}" style="width: 50px; text-align: center;"/>
+        <span> / </span>
+        <input type="number" name="system.durability.max" value="{{system.durability.max}}" style="width: 50px; text-align: center;"/>
+        <a class="roll-durability" title="Rolar Máx Durabilidade (usa a fórmula acima)" style="cursor: pointer; padding: 5px; font-size: 18px; color: #444;"><i class="fas fa-dice"></i></a>
+      </div>
+    </div>
+    {{/if}}
+
+    {{#if (eq item.type "occupation")}}
+    <div class="form-group">
+      <label>Arma Inicial</label>
+      <input type="text" name="system.startingWeapon" value="{{system.startingWeapon}}"/>
+    </div>
+    <div class="form-group">
+      <label>Habilidades (Perícias)</label>
+      <input type="text" name="system.skills" value="{{system.skills}}"/>
+    </div>
+    {{/if}}
+
+    {{#if (eq item.type "origin")}}
+    <div class="form-group">
+      <label>Habilidades (Opções da Região)</label>
+      <input type="text" name="system.skills" value="{{system.skills}}"/>
+    </div>
+    {{/if}}
+
+    <div class="form-group" style="margin-top: 10px;">
+      <label>Descrição e Regras</label>
+      <div class="description-container" style="height: 200px;">
+        <textarea name="system.description" data-dtype="String" style="width: 100%; height: 100%; padding: 5px; resize: none; background: rgba(0,0,0,0.5); color: #e0e0e0; border: 1px solid #444; font-family: inherit;">{{system.description}}</textarea>
+      </div>
+    </div>
+  </div>
+</form>

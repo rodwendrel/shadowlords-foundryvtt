@@ -1,0 +1,76 @@
+/* Estilização de Diários (Journals) */
+
+.journal-sheet .window-content {
+  @include noise-texture;
+  color: $color-text-light;
+  font-family: $font-primary;
+  border: $border-thickness solid $color-border-main;
+  border-radius: $border-radius-main;
+  
+  .journal-entry-content, .editor-content, .journal-page-content {
+    background: transparent;
+    color: $color-text-light;
+    padding: 15px;
+
+    h1, h2, h3, h4 {
+      color: $color-border-main;
+      border-bottom: 1px solid $color-border-subtle;
+      padding-bottom: 5px;
+      margin-top: 15px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      line-height: 1.6;
+      margin-bottom: 1em;
+    }
+
+    blockquote {
+      border-left: 4px solid $color-border-subtle;
+      background: $color-bg-panel;
+      padding: 10px 15px;
+      margin: 15px 0;
+      font-style: italic;
+      color: #ccc;
+    }
+
+    /* Tabelas em Diários */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 15px;
+      background: $color-bg-panel;
+      border: 1px solid $color-border-subtle;
+
+      th, td {
+        border: 1px solid $color-border-subtle;
+        padding: 8px;
+        text-align: left;
+      }
+
+      th {
+        background: rgba(0, 0, 0, 0.5);
+        color: $color-border-main;
+        font-weight: bold;
+      }
+
+      tr:nth-child(even) {
+        background: rgba(255, 255, 255, 0.02);
+      }
+    }
+
+    /* Links para outros documentos */
+    a.entity-link, a.content-link {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px dashed $color-border-subtle;
+      color: $color-border-main;
+      padding: 1px 4px;
+      border-radius: 4px;
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.2);
+        border-color: $color-border-main;
+      }
+    }
+  }
+}

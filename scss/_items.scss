@@ -1,0 +1,114 @@
+.shadowlords {
+  /* Tabs */
+  .tabs {
+    flex: 0 0 auto;
+    border-bottom: 1px solid $color-border-subtle;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    padding: 10px;
+    
+    .item {
+      color: $color-text-muted;
+      border-bottom: 2px solid transparent;
+      padding: 5px 15px;
+      font-weight: bold;
+      font-size: 16px;
+      transition: all 0.2s;
+      
+      &.active {
+        color: $color-border-main;
+        border-bottom: 2px solid $color-border-main;
+        text-shadow: none;
+      }
+      
+      &:hover {
+        text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+      }
+    }
+  }
+
+  /* Item List */
+  .sheet-body h2 {
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .item-create {
+      font-size: 14px;
+      color: $color-text-muted;
+      &:hover {
+        color: $color-border-main;
+      }
+    }
+  }
+
+  .item-list {
+    list-style: none;
+    margin: 0 0 20px 0;
+    padding: 0;
+
+    .item {
+      border-bottom: 1px solid #333;
+      padding: 8px 5px;
+      display: flex;
+      align-items: center;
+      transition: background 0.2s;
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.02);
+      }
+
+      .item-name {
+        flex: 1;
+        cursor: pointer;
+        
+        h4 {
+          margin: 0;
+          font-size: 16px;
+          font-weight: normal;
+        }
+      }
+    }
+  }
+
+  /* Item Controls */
+  .item-controls {
+    display: flex;
+    gap: 8px;
+
+    .item-control {
+      color: $color-text-muted;
+      cursor: pointer;
+      font-size: 14px;
+      transition: color 0.2s;
+      
+      &:hover {
+        color: $color-border-main;
+      }
+
+      &.item-delete:hover {
+        color: $color-accent-danger;
+      }
+
+      &.item-damage {
+        color: #aa4444;
+        &:hover {
+          color: $color-accent-danger;
+        }
+      }
+      
+      &.item-toggle {
+        &.equipped {
+          color: $color-border-main;
+          text-shadow: 0 0 5px $color-border-main;
+        }
+        &.unequipped {
+          color: #444;
+        }
+      }
+    }
+  }
+}
